@@ -69,19 +69,18 @@
                             <a class="dropdown-item" href="manejoClientes.php">MANEJO DE CLIENTES CON DIFICULTADES, QUEJAS Y RECLAMOS</a>
                         </div>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="egresados.php">Egresados</a>
+                    </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="politicasDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             Políticas
                         </a>
-                        <div class="dropdown-menu" aria-labelledby="politicasDropdown">
-                            <a class="dropdown-item" href="#calidad">Política de Calidad</a>
-                            <a class="dropdown-item" href="#privacidad">Política de Privacidad</a>
-                            <a class="dropdown-item" href="#reglamento">Reglamento Institucional</a>
+                         <div class="dropdown-menu" aria-labelledby="politicasDropdown">
+                            <a class="dropdown-item" href="/DOCS/PSPI.pdf" target="_blank">Política de seguridad y privacidad de la información</a>
                         </div>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Egresados</a>
-                    </li>
+                    
                 </ul>
                 <a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal"
                     class="btn btn-brand ms-lg-3">Contáctenos</a>
